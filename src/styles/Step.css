@@ -1,0 +1,58 @@
+.step-container {
+  max-width: 450px;
+  margin: 50px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  background-color: #f0f4f8;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.step-container label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+.step-container input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.step-container .error {
+  display: block;
+  margin-top: 5px;
+  color: red;
+  font-size: 13px;
+}
+
+.step-container .buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.step-container button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.step-container button:hover:not(:disabled) {
+  background-color: #45a049;
+}
+
+.step-container button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
